@@ -1,36 +1,21 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 下一页 · Next.js 入门
 
-## Getting Started
+用同一个项目演示首页、共享布局、动态文章页和本地学习进度。文章来自 `src/app/lessons.ts`。联络页只链接 GitHub 项目和作者资料，无表单服务。
 
-First, run the development server:
+## 运行
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+使用 Node.js 22 及以上版本。运行 `npm ci` 和 `npm run dev`，访问 http://localhost:3000 。生产检查可运行 `npm run lint`、`npm run build` 和 `npm start`。
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 自测
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+1. 从首页打开第一篇，在文末操作「标记完成」后刷新，检查练习列表已有进度。
+2. 用「下一篇」依次打开文章。访问 `/blog/not-found-test`，检查缺页提示和返回入口。
+3. 依次打开关于和联系页，检查头部导航和键盘焦点。禁止本地存储后，应仍能浏览和临时操作练习。
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 静态预览
 
-## Learn More
+在 `/get-start-Nextjs/` 子目录托管静态网页时，构建前将 `STATIC_PREVIEW` 环境变量设为 `1`，把生成的 `out/` 内容放到该子目录。使用 `npm start` 时请保持该变量未设置并重新构建。
 
-To learn more about Next.js, take a look at the following resources:
+## 本地字体
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+项目使用仓库内置的 Geist 和 Geist Mono 1.200，无需从网络加载字体。许可正文见 [OFL.txt](src/app/fonts/OFL.txt)，来源为 [Vercel 的 1.2.0 版本](https://github.com/vercel/geist-font/blob/1.2.0/LICENSE.txt)。
